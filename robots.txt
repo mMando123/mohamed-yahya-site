@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mmando123.github.io/mohamed-yahya-site/sitemap.xml
